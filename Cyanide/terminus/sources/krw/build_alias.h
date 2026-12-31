@@ -33,8 +33,8 @@ static inline const char *KRWOffsetsBuild(const char *machine,
         "iPhone18,3", "iPhone18,4", "iPhone18,5",
     };
     // Apple published no 24A435 firmware for these: the iPhone 18 Pro models
-    // and the A13 iPhones (iPhone 11 family and SE 2). Their 24A437
-    // kernelcaches match the 24A446 kernel and ANE driver.
+    // and the A13 iPhones (iPhone 11 family and SE 2). Their 24A437 and
+    // 24A8428 kernelcaches match the 24A446 kernel and ANE driver.
     static const char *const kDevices24A437Only[] = {
         "iPhone19,2", "iPhone19,3", "iPhone19,7",
         "iPhone12,1", "iPhone12,3", "iPhone12,5", "iPhone12,8",
@@ -47,7 +47,7 @@ static inline const char *KRWOffsetsBuild(const char *machine,
     if (!machine || !build) return build;
     if (strcmp(machine, "iPhone12,1") == 0 &&
         strcmp(build, "24B120") == 0) return "24B119";
-    const int is437 = strcmp(build, "24A437") == 0;
+    const int is437 = strcmp(build, "24A437") == 0 || strcmp(build, "24A8428") == 0;
     if (!is437 && strcmp(build, "24A435") != 0) return build;
     for (size_t i = 0; i < sizeof(kPhones) / sizeof(kPhones[0]); ++i) {
         if (strcmp(machine, kPhones[i]) == 0) return "24A446";
