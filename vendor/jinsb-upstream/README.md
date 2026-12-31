@@ -14,3 +14,7 @@ Upstream claims iOS 27.0 through 27.2.1. Tested release 2.1.1 specifically repor
 Next engineering gates: import licensed source files as isolated vendor snapshot; audit license/implementation duplicates; implement build exclusion by default; verify a valid arm64e toolchain and CI; hardware validation prior to enabling any tweak.
 
 No OS updates or persistent tweaks.
+
+## Import state (2026-12-31)
+
+Pinned upstream files imported in this research branch: `build.sh`, `tweak_sources/Dock5/{Tweak.xm,Dock5.plist,Makefile}` and `tweak_sources/Atria/LICENSE`. These are **source references only**, deliberately not linked into the Cyanide build or enabled at runtime. The complete upstream repository has **not** been copied. Refer to upstream commit for other files.
