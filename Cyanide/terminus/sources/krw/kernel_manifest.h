@@ -574,6 +574,7 @@ static const KRWKernelManifestEntry kKRWKernelManifest[] = {
     { "iphone19,3-24B5089g", "iPhone19,3", "24B5089g", "7176443585ce2404a502dca82161bb66e3b4244e91f3bb2097e461d49226f516", 11, 1, 1, 1 },
     { "iphone19,3-24B5099f", "iPhone19,3", "24B5099f", "ee27ed52e6c3a08bb815fc54805870059e0743011acff08c20196f944e380ec8", 11, 1, 1, 1 },
     { "iphone19,3-24B5110a", "iPhone19,3", "24B5110a", "be80c690fd56f3f0aebb5da12e1554f7aa1e47f4733e30499b6d8c06c2ab14c7", 11, 1, 1, 1 },
+    { "iphone19,3-24A8428", "iPhone19,3", "24A8428", "d453b3c331196fffceada96cde81d240c026dc04169f79f30747cbf3012f620c", 11, 1, 1, 1 },
     { "iphone19,4-24A94232", "iPhone19,4", "24A94232", "cfd0dad7e4063eafba5aabfc29c8b7cc8d91120fd1127b37511f64b9fc1aff60", 11, 0, 1, 1 },
     { "iphone19,4-24A94425", "iPhone19,4", "24A94425", "cfd0dad7e4063eafba5aabfc29c8b7cc8d91120fd1127b37511f64b9fc1aff60", 11, 0, 1, 1 },
     { "iphone19,4-24B91034", "iPhone19,4", "24B91034", "76c97588efa58617be1efcd4281ee207255fbd4ad8e3cf4354b21d07a9e2fef4", 11, 0, 1, 1 },
